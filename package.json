@@ -1,32 +1,37 @@
 {
-  "name": "com.nonsensicallab.nonsensicalkit.webgl",
-  "displayName": "NonsensicalKit.WebGL",
-  "author": {
-    "name": "NonsensicalLab"
-  },
-  "version": "0.9.0",
-  "unity": "2021.3",
-  "license": "MIT",
-  "description": "WebGL相关，依赖Core",
-  "dependencies": {
-    "com.nonsensicallab.nonsensicalkit.core": "1.0.7",
-    "com.unity.textmeshpro": "3.0.9"
-  },
-  "samples": [
-    {
-      "displayName": "NonsensicalTemplate",
-      "description": "WebGL模板",
-      "path": "Samples~/NonsensicalTemplate"
+    "name": "com.nonsensicallab.nonsensicalkit.webgl",
+    "displayName": "NonsensicalKit.WebGL",
+    "author": {
+        "name": "NonsensicalLab"
     },
-    {
-      "displayName": "TransparentBackground",
-      "description": "透明背景",
-      "path": "Samples~/TransparentBackground"
+    "version": "0.9.0",
+    "unity": "2021.3",
+    "license": "MIT",
+    "description": "WebGL相关，依赖Core",
+    "dependencies": {
+        "com.nonsensicallab.nonsensicalkit.core": "1.0.7",
+        "com.unity.textmeshpro": "3.0.9"
     },
-    {
-      "displayName": "WebIframeSample",
-      "description": "WebIframe示例",
-      "path": "Samples~/WebIframeSample"
-    }
-  ]
+    "samples": [
+        {
+            "displayName": "NonsensicalTemplate",
+            "description": "WebGL模板",
+            "path": "Samples~/NonsensicalTemplate"
+        },
+        {
+            "displayName": "NonsensicalTemplate2",
+            "description": "WebGL模板(首页科技美化版本)",
+            "path": "Samples~/NonsensicalTemplate2"
+        },
+        {
+            "displayName": "TransparentBackground",
+            "description": "透明背景",
+            "path": "Samples~/TransparentBackground"
+        },
+        {
+            "displayName": "WebIframeSample",
+            "description": "WebIframe示例",
+            "path": "Samples~/WebIframeSample"
+        }
+    ]
 }
