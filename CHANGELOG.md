@@ -10,4 +10,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 
 - 基础功能，具体参考README文档
+
+## [1.0.0] - 2026-12-11
+
+### Added
+
 - 添加新的科技感首页
